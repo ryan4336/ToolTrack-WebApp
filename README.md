@@ -13,3 +13,4 @@ ToolTrack is a web-based tool inventory and assignment management application bu
 * **Frontend:** HTML, CSS, JavaScript
 * **Database:** MySQL (hosted on Aiven)
 * **Deployment / Environment:** Docker
+<img width="1818" height="923" alt="24d2a66f-8699-4c0c-b480-b757bd967e5f" src="https://github.com/user-attachments/assets/8ce310bc-5f60-4387-9c8a-096341cb4821" />
